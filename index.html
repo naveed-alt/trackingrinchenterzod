@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rinchen Terdzö Transmissions | Pema Ösel Ling</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600&family=Noto+Serif+Tibetan&display=swap" rel="stylesheet">
+  <style>
+    :root { --ink:#302a25; --muted:#665b4d; --red:#8c1d1d; --red-dark:#691313; --paper:#f7f3ec; --gold:#d9c39f; --panel:#fcfaf6; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; color:var(--ink); background:var(--paper); font-family:Inter,sans-serif; }
+    .display { font-family:Cinzel,serif; }
+    .tibetan { font-family:'Noto Serif Tibetan',serif; }
+    .page { display:none; animation:rise .45s ease both; }
+    .page.active { display:block; }
+    .panel { background:rgba(252,250,246,.88); border:1px solid #e9dfcf; box-shadow:0 10px 30px rgba(65,46,24,.06); }
+    .panel:hover { border-color:#d8c39f; }
+    button,a,input,select,textarea { transition:all .2s ease; }
+    @keyframes rise { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:none; } }
+    @media (prefers-reduced-motion:reduce) { *,*::before,*::after { animation:none!important; transition:none!important; scroll-behavior:auto!important; } }
+  </style>
+</head>
+<body>
+  <header class="sticky top-0 z-20 border-b-2 border-[#8c1d1d] bg-[#ead8ba]/95 backdrop-blur">
+    <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-5 py-4 lg:flex-row">
+      <button onclick="showPage('home')" class="text-center lg:text-left">
+        <span class="tibetan block text-xl text-[#8c1d1d]">རིན་ཆེན་གཏེར་མཛོད།</span>
+        <span class="display block text-lg font-bold tracking-[.16em] text-[#8c1d1d]">RINCHEN TERDZÖ</span>
+        <span class="block font-mono text-[10px] font-semibold uppercase tracking-widest text-[#584b3b]">Pema Ösel Ling · 2026–2027</span>
+      </button>
+      <nav class="flex flex-wrap justify-center gap-1 text-[11px] font-semibold uppercase tracking-[.14em] text-[#665b4d]" aria-label="Main navigation">
+        <button data-nav="home" onclick="showPage('home')" class="nav px-3 py-2 text-[#8c1d1d]">Home</button>
+        <button data-nav="transmissions" onclick="showPage('transmissions')" class="nav px-3 py-2 hover:text-[#8c1d1d]">Transmissions</button>
+        <button data-nav="tracker" onclick="showPage('tracker')" class="nav px-3 py-2 hover:text-[#8c1d1d]">Tracker</button>
+        <button data-nav="tertons" onclick="showPage('tertons')" class="nav px-3 py-2 hover:text-[#8c1d1d]">Tertön Atlas</button>
+        <button data-nav="attend" onclick="showPage('attend')" class="nav px-3 py-2 hover:text-[#8c1d1d]">Attend</button>
+      </nav>
+    </div>
+    <div class="border-t border-[#8c1d1d]/10 px-5 py-2 text-center font-mono text-[9px] uppercase tracking-[.2em] text-[#8c1d1d]/70">Educational draft for review · schedule data remains subject to editorial verification</div>
+  </header>
+
+  <main class="mx-auto min-h-[70vh] max-w-7xl px-5 py-10">
+    <section id="page-home" class="page active">
+      <div class="relative overflow-hidden rounded-sm border border-[#e4d7c3] bg-gradient-to-b from-[#ead8ba] via-[#f7f3ec] to-[#f7f3ec] px-6 py-20 text-center md:px-16">
+        <div class="absolute inset-0 bg-cover bg-center opacity-[.12] mix-blend-multiply" style="background-image:url('https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1600&q=80')"></div>
+        <div class="relative mx-auto max-w-4xl">
+          <p class="mb-4 font-mono text-[10px] font-bold uppercase tracking-[.25em] text-[#b55d00]">A living treasury of revealed wisdom</p>
+          <h1 class="display text-4xl font-semibold tracking-wide text-[#8c1d1d] md:text-6xl">The Treasury of Precious Termas</h1>
+          <div class="mx-auto my-7 h-px w-16 bg-[#8c1d1d]"></div>
+          <p class="mx-auto max-w-3xl text-sm leading-7 text-[#4d4439]">The <em>Rinchen Terdzö Chenmo</em> gathers centuries of Nyingma treasure revelation into one living stream of empowerment, oral transmission, and practice instruction. At Pema Ösel Ling, Tulku Thadral Rinpoche will offer this rare cycle across 112 days.</p>
+          <div class="mt-9 flex flex-wrap justify-center gap-3">
+            <button onclick="showPage('tracker')" class="rounded bg-[#8c1d1d] px-5 py-3 text-xs font-semibold uppercase tracking-widest text-white hover:bg-[#691313]">Open the tracker</button>
+            <button onclick="showPage('transmissions')" class="rounded border border-[#8c1d1d] px-5 py-3 text-xs font-semibold uppercase tracking-widest text-[#8c1d1d] hover:bg-white/60">Explore transmissions</button>
+          </div>
+        </div>
+      </div>
+      <div class="grid gap-6 py-12 md:grid-cols-3">
+        <article class="panel rounded p-6"><p class="mb-2 font-mono text-[10px] font-bold uppercase tracking-widest text-[#b55d00]">Nov 1, 2026</p><h2 class="display mb-3 text-xl text-[#8c1d1d]">The opening stream</h2><p class="text-sm leading-6 text-[#665b4d]">The cycle begins with purification, the Four Rounds, and the first peaceful and wrathful deity transmissions.</p></article>
+        <article class="panel rounded p-6"><p class="mb-2 font-mono text-[10px] font-bold uppercase tracking-widest text-[#b55d00]">Three inner tantras</p><h2 class="display mb-3 text-xl text-[#8c1d1d]">Mahāyoga · Anuyoga · Atiyoga</h2><p class="text-sm leading-6 text-[#665b4d]">Browse the Treasury through generation stage, completion stage, and the Great Perfection.</p></article>
+        <article class="panel rounded p-6"><p class="mb-2 font-mono text-[10px] font-bold uppercase tracking-widest text-[#b55d00]">Living lineage</p><h2 class="display mb-3 text-xl text-[#8c1d1d]">Kongtrul to Dudjom</h2><p class="text-sm leading-6 text-[#665b4d]">A nineteenth-century work of preservation continues through teacher-to-student transmission.</p></article>
+      </div>
+    </section>
+
+    <section id="page-transmissions" class="page">
+      <div class="mx-auto max-w-4xl text-center"><p class="font-mono text-[10px] font-bold uppercase tracking-[.24em] text-[#b55d00]">The inner tantras</p><h1 class="display mt-2 text-4xl text-[#8c1d1d]">The Transmissions</h1><p class="mt-5 text-sm leading-7 text-[#665b4d]">The Treasury contains hundreds of cycles. These three lenses offer a clear orientation without reducing the distinct character of each revealed stream.</p></div>
+      <div class="mx-auto mt-9 max-w-5xl"><div class="flex flex-wrap justify-center gap-2 border-b border-[#d9c39f] pb-5"><button class="cycle rounded bg-[#8c1d1d] px-4 py-2 text-xs font-semibold text-white" onclick="showCycle('maha',this)">Mahāyoga</button><button class="cycle rounded border border-[#d9c39f] bg-[#ead8ba] px-4 py-2 text-xs font-semibold text-[#665b4d]" onclick="showCycle('anu',this)">Anuyoga</button><button class="cycle rounded border border-[#d9c39f] bg-[#ead8ba] px-4 py-2 text-xs font-semibold text-[#665b4d]" onclick="showCycle('ati',this)">Atiyoga</button></div>
+        <div id="cycle-maha" class="cycle-panel mt-7"><div class="panel border-l-4 border-l-[#8c1d1d] rounded p-7"><p class="font-mono text-[10px] font-bold uppercase tracking-widest text-[#b55d00]">Generation stage</p><h2 class="display mt-2 text-3xl text-[#8c1d1d]">Mahāyoga</h2><p class="mt-4 text-sm leading-7 text-[#665b4d]">Mahāyoga transforms perception through deity, mantra, mandala, and sacred appearance. Its major streams include Guru, Yidam, Ḍākinī, and Protector cycles.</p></div><div class="mt-6 grid gap-5 md:grid-cols-2"><div class="panel rounded p-6"><h3 class="display text-xl text-[#8c1d1d]">Guru</h3><p class="mt-2 text-sm leading-6 text-[#665b4d]">The root of blessings: many manifestations of Guru Padmasambhava and the lineage masters.</p></div><div class="panel rounded p-6"><h3 class="display text-xl text-[#8c1d1d]">Yidam</h3><p class="mt-2 text-sm leading-6 text-[#665b4d]">The root of siddhi: meditational deities and the mandalas of awakened body, speech, and mind.</p></div><div class="panel rounded p-6"><h3 class="display text-xl text-[#8c1d1d]">Ḍākinī</h3><p class="mt-2 text-sm leading-6 text-[#665b4d]">The wisdom aspect of realization and the luminous activity of the terma stream.</p></div><div class="panel rounded p-6"><h3 class="display text-xl text-[#8c1d1d]">Protectors</h3><p class="mt-2 text-sm leading-6 text-[#665b4d]">Enlightened guardians who uphold samaya and support the conditions for practice.</p></div></div></div>
+        <div id="cycle-anu" class="cycle-panel mt-7 hidden"><div class="panel rounded p-7"><p class="font-mono text-[10px] font-bold uppercase tracking-widest text-[#b55d00]">Completion stage</p><h2 class="display mt-2 text-3xl text-[#8c1d1d]">Anuyoga</h2><p class="mt-4 text-sm leading-7 text-[#665b4d]">Anuyoga works with the vajra body: channels, winds, and vital essences. It forms a bridge between symbolic transformation and direct recognition.</p></div></div>
+        <div id="cycle-ati" class="cycle-panel mt-7 hidden"><div class="panel rounded p-7"><p class="font-mono text-[10px] font-bold uppercase tracking-widest text-[#b55d00]">The Great Perfection</p><h2 class="display mt-2 text-3xl text-[#8c1d1d]">Atiyoga</h2><p class="mt-4 text-sm leading-7 text-[#665b4d]">Dzogchen points directly to naturally perfect awareness. This orientation is educational and does not substitute for receiving guidance from a qualified master.</p></div></div>
+      </div>
+    </section>
+
+    <section id="page-tracker" class="page"><div class="mx-auto max-w-6xl"><div class="text-center"><p class="font-mono text-[10px] font-bold uppercase tracking-[.24em] text-[#b55d00]">Interactive calendar and transmission index</p><h1 class="display mt-2 text-4xl text-[#8c1d1d]">Empowerment Tracker</h1><p class="mx-auto mt-4 max-w-2xl text-sm leading-6 text-[#665b4d]">Search by title, date, section, tertön, number, or your own saved notes.</p></div><div class="panel mt-8 rounded p-5"><div class="grid gap-3 md:grid-cols-[1fr_180px_180px]"><input id="search" oninput="renderTracker()" class="rounded border border-[#d9c39f] bg-white px-3 py-2 text-sm outline-none focus:border-[#8c1d1d]" placeholder="Search transmissions..."><select id="section" onchange="renderTracker()" class="rounded border border-[#d9c39f] bg-white px-3 py-2 text-sm"><option value="">All sections</option><option>Mahāyoga</option><option>Anuyoga</option><option>Atiyoga</option></select><button onclick="clearSearch()" class="rounded border border-[#d9c39f] px-3 py-2 text-xs font-bold uppercase tracking-widest text-[#8c1d1d] hover:bg-[#ead8ba]">Clear</button></div><p id="summary" class="mt-3 text-xs text-[#665b4d]"></p></div><div id="results" class="mt-6 grid gap-4 md:grid-cols-2"></div></div></section>
+
+    <section id="page-tertons" class="page"><div class="mx-auto max-w-6xl"><div class="text-center"><p class="font-mono text-[10px] font-bold uppercase tracking-[.24em] text-[#b55d00]">Tertön atlas</p><h1 class="display mt-2 text-4xl text-[#8c1d1d]">The Treasure Revealers</h1><p class="mx-auto mt-4 max-w-3xl text-sm leading-7 text-[#665b4d]">Schedule-linked names are listed below. Biographies, Tibetan names, dates, geography, images, and lineage connections remain under editorial review.</p></div><div id="terton-results" class="mt-9 grid gap-5 md:grid-cols-2"></div></div></section>
+
+    <section id="page-attend" class="page"><div class="mx-auto max-w-5xl"><div class="text-center"><p class="font-mono text-[10px] font-bold uppercase tracking-[.24em] text-[#b55d00]">Registration and visit</p><h1 class="display mt-2 text-4xl text-[#8c1d1d]">Attend</h1></div><div class="mt-9 grid gap-5 md:grid-cols-3"><div class="panel rounded p-6"><h2 class="display text-xl text-[#8c1d1d]">Registration</h2><a class="mt-4 block text-sm font-semibold text-[#8c1d1d] hover:underline" href="mailto:office@vajrayana.org">office@vajrayana.org</a><p class="mt-2 text-sm text-[#665b4d]">(831) 761-6266</p></div><div class="panel rounded p-6"><h2 class="display text-xl text-[#8c1d1d]">Location</h2><p class="mt-4 text-sm leading-6 text-[#665b4d]">Pema Ösel Ling<br>2013 Eureka Canyon Road<br>Watsonville, CA 95076</p></div><div class="panel rounded p-6"><h2 class="display text-xl text-[#8c1d1d]">Preparation</h2><p class="mt-4 text-sm leading-6 text-[#665b4d]">Registration, lodging, schedule, commitments, and attendance guidelines will be added as they are finalized.</p></div></div></div></section>
+  </main>
+
+  <footer class="border-t-4 border-[#b55d00] bg-[#8c1d1d] px-5 py-10 text-center text-[#ead8ba]"><p class="display text-xs font-bold tracking-[.2em]">VAJRAYANA FOUNDATION</p><p class="mt-2 text-xs opacity-80">Pema Ösel Ling · Santa Cruz Mountains, California</p><p class="tibetan mx-auto mt-6 max-w-3xl border-t border-[#ae3232] pt-5 text-base leading-8">སེམས་ཅན་ཐམས་ཅད་བདེ་བ་དང་། བདེ་བའི་རྒྱུ་དང་ལྡན་པར་ཤོག།</p></footer>
+
+  <script>
+    const empowerments = [
+      { date:'Nov 1, 2026', section:'Mahāyoga', number:1, title:'Mindroling Vajrasattva: Preliminary for Purification and Main Empowerment for Increasing Qualities', terton:'Karma Lingpa', tibetan:'སིན་གིང་རོར་སྡེམས།' },
+      { date:'Nov 1, 2026', section:'Mahāyoga', number:2, title:'Four Rounds Empowerment for the Embodiment of Secrets', terton:'Karma Lingpa', tibetan:'གསང་འདུས་ཟླུམ་པོ་བཞི།' },
+      { date:'Nov 2, 2026', section:'Mahāyoga', number:5, title:'The Medium Length Main Empowerment for Karma Lingpa’s Treasure', terton:'Karma Lingpa', tibetan:'ཀརྨ་གིང་པའི་གཏེར་ཆོས།' },
+      { date:'Nov 5, 2026', section:'Mahāyoga', number:16, title:'The Empowerment for the Peaceful Deities from Chokgyur Lingpa’s Profound Tantra', terton:'Chokgyur Lingpa', tibetan:'མཆོག་གིང་ཞི་བའི་དབང་།' },
+      { date:'Feb 13, 2027', section:'Anuyoga', number:779, title:'Chokgyur Lingpa’s Great Transmission, Vajra Array', terton:'Chokgyur Lingpa', tibetan:'མཆོག་གིང་ལུང་ཆེན།' },
+      { date:'Feb 14, 2027', section:'Atiyoga', number:785, title:'Zhikpo Lingpa’s Great Perfection, Heart Essence of Secrets', terton:'Zhikpo Lingpa', tibetan:'ཞིག་གིང་རོགས་ཆེན་གསང་བ་སྙིང་ཐིག' },
+      { date:'Feb 20, 2027', section:'Atiyoga', number:815, title:'Tsok and Fulfillment Offerings in Gratitude', terton:'', tibetan:'གཏང་རག་ཚོགས་བསང་།' }
+    ];
+    const tertons = ['Chokgyur Lingpa','Chöje Lingpa','Dorje Lingpa','Jamyang Khyentse Wangpo','Karma Lingpa','Nyangral Nyima Özer','Padma Lingpa','Ratna Lingpa','Zhikpo Lingpa'];
+    function showPage(id) { document.querySelectorAll('.page').forEach(page => page.classList.toggle('active', page.id === 'page-' + id)); document.querySelectorAll('.nav').forEach(nav => nav.classList.toggle('text-[#8c1d1d]', nav.dataset.nav === id)); if (id === 'tracker') renderTracker(); if (id === 'tertons') renderTertons(); window.scrollTo({top:0,behavior:'smooth'}); }
+    function showCycle(id, button) { document.querySelectorAll('.cycle-panel').forEach(panel => panel.classList.add('hidden')); document.getElementById('cycle-' + id).classList.remove('hidden'); document.querySelectorAll('.cycle').forEach(tab => { tab.className='cycle rounded border border-[#d9c39f] bg-[#ead8ba] px-4 py-2 text-xs font-semibold text-[#665b4d]'; }); button.className='cycle rounded bg-[#8c1d1d] px-4 py-2 text-xs font-semibold text-white'; }
+    function renderTracker() { const query=(document.getElementById('search').value||'').toLowerCase(); const section=document.getElementById('section').value; const found=empowerments.filter(item => (!query || Object.values(item).join(' ').toLowerCase().includes(query)) && (!section || item.section===section)); document.getElementById('summary').textContent=`Showing ${found.length} of ${empowerments.length} schedule-linked entries in this review build.`; document.getElementById('results').innerHTML=found.map(item=>`<article class="panel rounded p-5"><div class="font-mono text-[10px] font-bold uppercase tracking-widest text-[#b55d00]">Empowerment ${item.number} · ${item.date}</div><h2 class="display mt-2 text-lg text-[#8c1d1d]">${item.title}</h2><p class="tibetan mt-2 text-sm text-[#665b4d]">${item.tibetan}</p><p class="mt-4 text-xs text-[#665b4d]"><strong class="text-[#8c1d1d]">Tertön:</strong> ${item.terton || 'To be identified'} · <strong class="text-[#8c1d1d]">Section:</strong> ${item.section}</p></article>`).join('') || '<p class="text-sm text-[#665b4d]">No matching transmissions found.</p>'; }
+    function clearSearch() { document.getElementById('search').value=''; document.getElementById('section').value=''; renderTracker(); }
+    function renderTertons() { document.getElementById('terton-results').innerHTML=tertons.map(name=>{const entries=empowerments.filter(item=>item.terton===name); return `<article class="panel rounded p-6"><p class="font-mono text-[10px] font-bold uppercase tracking-widest text-[#b55d00]">Tertön / treasure holder</p><h2 class="display mt-2 text-xl text-[#8c1d1d]">${name}</h2><p class="mt-2 text-xs text-[#665b4d]">Tibetan name, life dates, image, geography, and connections: to be verified.</p><div class="mt-4 border-t border-[#e9dfcf] pt-4 text-xs text-[#665b4d]">${entries.length ? entries.map(item=>`<div class="py-1">#${item.number} · ${item.date}</div>`).join('') : 'Schedule-linked entries to be reviewed.'}</div></article>`}).join(''); }
+    document.addEventListener('DOMContentLoaded',()=>{ renderTracker(); renderTertons(); });
+  </script>
+</body>
+</html>
